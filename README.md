@@ -50,3 +50,4 @@ Open http://127.0.0.1:5000.
 - The dataset appears synthetic or semi-synthetic.
 - Each row is one flight, so drift within a flight cannot be studied.
 - Some months have few flights, so single-month boxes in Animation 2 are thin.
+
