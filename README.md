@@ -1,17 +1,17 @@
-# Reported GPS Accuracy in Drone Operations (Topic ID: AUT-03)
+﻿# Reported GPS Accuracy in Drone Operations (Topic ID: AUT-03)
 
 Student: LUNTAO, TUPM-26-1947 | Course: Computer Programming 1 final project, TUP Manila
 
 A Flask web application where registered users sign in to a protected dashboard showing statistics, three static graphs, and two playable animations for a drone operations dataset.
 
 ## Dataset
-- Source: Supplemental Drone Telemetry Data and Operations Log (Kaggle) - [PASTE URL]
-- License: [PASTE LICENSE FROM THE KAGGLE PAGE]
+- Source: Supplemental Drone Telemetry Data and Operations Log (Kaggle) - https://www.kaggle.com/datasets/samsudeenashad/supplemental-drone-telemetry-data-and-operations-log
+- License: CC0: Public Domain (Kaggle dataset by Samsudeen Ashad)
 - Appears synthetic or semi-synthetic. This is disclosed here, in the paper, and on the Methodology page. Findings describe this sample only.
 - Variables: GPS Accuracy (meters), Wind Speed (m/s), Altitude (meters), Application, Flight Date, Drone ID
 - Unique filter: flights whose Application is Aerial Photography or Agricultural Spraying (set in `FILTER` in `analysis/pipeline.py`)
 - Comparison groups: Aerial Photography vs Agricultural Spraying
-- Place the CSV at `data/drone_operations_log.csv`. [If the license does not allow redistribution, write: "Download the file from the URL above, rename it, and place it here."]
+- Place the CSV at `data/drone_operations_log.csv`.
 
 ## Retained from Laboratory Activity 10
 Flask with Jinja2 templates, Flask-WTF validated forms with CSRF protection, Flask-SQLAlchemy (SQLite) user accounts with hashed passwords, Flask-Login sessions, `app.py`, `models.py`, `forms.py`, and a shared `base.html`.
