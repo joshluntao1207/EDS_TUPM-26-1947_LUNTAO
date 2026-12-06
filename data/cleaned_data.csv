@@ -1,0 +1,217 @@
+Drone ID,Application,Drone Size,Drone Model,Manufacturer,Propeller Count,Max Carry Weight (kg),Actual Carry Weight (kg),Payload Type,Payload Description,Altitude (meters),Flight Duration (minutes),Distance Flown (km),Operator ID,Flight Date,Battery Remaining (%),GPS Accuracy (meters),Wind Speed (m/s),Obstacles Encountered,Flight Status,Regulatory Approval ID,Notes,GPS Accuracy (meters) outlier,Wind Speed (m/s) outlier,Altitude (meters) outlier
+D003,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.0,Liquid Tank,Pesticide solution,30,30.0,10.0,OP003,2025-03-22,40,3.5,7.8,Yes,Completed,REG-2025-GHI-789,"Field spraying, full tank, moderate wind",False,False,False
+D004,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Lightweight action camera,80,20.0,5.0,OP004,2025-03-23,92,1.2,2.1,No,Completed,REG-2025-JKL-012,"Recreational use, clear skies",False,False,False
+D028,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,25.0,Liquid Tank,Fertilizer solution,25,35.0,12.0,OP003,2025-03-02,35,4.0,8.1,Yes,Landed Unexpectedly,REG-2025-DEF-234,"Empty tank, unexpected landing in field",False,False,False
+D029,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,-0.2,Camera,Underwater camera,10,10.0,2.0,OP004,2025-03-01,100,0.5,1.0,No,Completed,REG-2025-GHI-567,"Invalid weight, likely sensor error",False,False,False
+D043,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,16.0,Liquid Tank,Organic fertilizer,35,32.0,11.0,OP003,2025-04-03,48,3.0,7.0,No,Completed,REG-2025-OPQ-345,,False,False,False
+D044,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Infrared camera,90,18.0,6.0,OP004,2025-04-04,95,1.0,1.9,No,Completed,REG-2025-RST-678,,False,False,False
+D052,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Neutral density filters,84,20.0,5.5,OP004,2025-04-12,90,1.1,2.1,No,Completed,REG-2025-OPQ-012,,False,False,False
+D053,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,16.8,Liquid Tank,Water for testing,33,30.0,9.5,OP003,2025-04-13,46,3.2,7.1,Yes,Completed,REG-2025-RST-345,,False,False,False
+D055,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Polarizing filter,89,22.0,6.2,OP004,2025-04-15,97,1.4,2.4,No,Completed,REG-2025-XYZ-901,,False,False,False
+D057,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.2,Liquid Tank,Plant growth hormone,29,34.0,10.5,OP003,2025-04-17,43,3.4,7.6,No,Completed,REG-2025-DEF-567,,False,False,False
+D059,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Wide-angle lens,81,18.0,5.8,OP004,2025-04-19,94,1.2,2.2,No,Completed,REG-2025-JKL-123,,False,False,False
+D062,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Time-lapse camera,86,23.0,6.5,OP004,2025-04-22,91,1.3,2.5,No,Completed,REG-2025-STU-012,,False,False,False
+D063,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Nutrient solution,31,33.0,10.2,OP003,2025-04-23,41,3.3,7.4,Yes,Completed,REG-2025-VWX-345,,False,False,False
+D065,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Action camera,83,17.0,5.9,OP004,2025-04-25,99,1.0,2.0,No,Completed,REG-2025-ABC-901,,False,False,False
+D067,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Defoliant,27,36.0,11.5,OP003,2025-04-27,39,3.6,7.9,Yes,Completed,REG-2025-GHI-567,,False,False,False
+D069,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Zoom lens,87,21.0,6.8,OP004,2025-04-29,92,1.5,2.6,No,Completed,REG-2025-MNO-123,,False,False,False
+D084,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,22.0,Liquid Tank,Water for irrigation testing,30,28.0,9.0,OP003,2025-05-03,38,3.3,7.5,Yes,Aborted,REG-2025-GHI-678,"Overweight, aborted takeoff",False,False,False
+D085,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,-0.1,Camera,Fisheye lens camera,85,15.0,3.0,OP004,2025-05-04,99,1.1,2.0,No,Completed,REG-2025-JKL-901,Invalid weight,False,False,False
+D109,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,16.0,Liquid Tank,Organic fertilizer,35,32.0,11.0,OP003,2025-04-03,48,3.0,7.0,No,Completed,REG-2025-OPQ-345,,False,False,False
+D110,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Infrared camera,90,18.0,6.0,OP004,2025-04-04,95,1.0,1.9,No,Completed,REG-2025-RST-678,,False,False,False
+D118,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Neutral density filters,84,20.0,5.5,OP004,2025-04-12,90,1.1,2.1,No,Completed,REG-2025-OPQ-012,,False,False,False
+D119,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,16.8,Liquid Tank,Water for testing,33,30.0,9.5,OP003,2025-04-13,46,3.2,7.1,Yes,Completed,REG-2025-RST-345,,False,False,False
+D121,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Polarizing filter,89,22.0,6.2,OP004,2025-04-15,97,1.4,2.4,No,Completed,REG-2025-XYZ-901,,False,False,False
+D123,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.2,Liquid Tank,Plant growth hormone,29,34.0,10.5,OP003,2025-04-17,43,3.4,7.6,No,Completed,REG-2025-DEF-567,,False,False,False
+D125,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Wide-angle lens,81,18.0,5.8,OP004,2025-04-19,94,1.2,2.2,No,Completed,REG-2025-JKL-123,,False,False,False
+D128,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Time-lapse camera,86,23.0,6.5,OP004,2025-04-22,91,1.3,2.5,No,Completed,REG-2025-STU-012,,False,False,False
+D129,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Nutrient solution,31,33.0,10.2,OP003,2025-04-23,41,3.3,7.4,Yes,Completed,REG-2025-VWX-345,,False,False,False
+D131,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Action camera,83,17.0,5.9,OP004,2025-04-25,99,1.0,2.0,No,Completed,REG-2025-ABC-901,,False,False,False
+D133,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Defoliant,27,36.0,11.5,OP003,2025-04-27,39,3.6,7.9,Yes,Completed,REG-2025-GHI-567,,False,False,False
+D135,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Zoom lens,87,21.0,6.8,OP004,2025-04-29,92,1.5,2.6,No,Completed,REG-2025-MNO-123,,False,False,False
+D142,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Standard lens,82,19.0,5.0,OP004,2025-05-02,93,1.1,2.0,No,Completed,REG-2025-GHI-234,,False,False,False
+D143,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Herbicide,32,31.0,10.0,OP003,2025-05-03,45,3.1,7.3,No,Completed,REG-2025-JKL-567,,False,False,False
+D145,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Telephoto lens,88,21.0,6.0,OP004,2025-05-05,96,1.3,2.3,No,Completed,REG-2025-OPQ-123,,False,False,False
+D147,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.0,Liquid Tank,Fungicide,28,33.0,9.0,OP003,2025-05-07,42,3.5,7.8,Yes,Completed,REG-2025-UVW-789,,False,False,False
+D149,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,ND filters,85,20.0,7.0,OP004,2025-05-09,98,1.0,2.1,No,Completed,REG-2025-ABC-345,,False,False,False
+D152,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,81,18.0,5.2,OP004,2025-05-12,94,1.2,2.3,No,Completed,REG-2025-JKL-234,,False,False,False
+D153,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Organic fertilizer,34,30.0,10.5,OP003,2025-05-13,47,3.1,7.2,No,Completed,REG-2025-MNO-567,,False,False,False
+D155,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Telephoto lens,87,20.0,6.1,OP004,2025-05-15,95,1.3,2.1,No,Completed,REG-2025-RST-123,,False,False,False
+D157,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Fungicide,27,32.0,8.8,OP003,2025-05-17,41,3.3,7.5,Yes,Completed,REG-2025-XYZ-789,,False,False,False
+D159,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,ND filters,84,19.0,6.5,OP004,2025-05-19,97,1.1,2.2,No,Completed,REG-2025-DEF-345,,False,False,False
+D162,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Time-lapse camera,85,22.0,6.8,OP004,2025-05-22,92,1.2,2.4,No,Completed,REG-2025-MNO-234,,False,False,False
+D163,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Nutrient solution,32,31.0,10.8,OP003,2025-05-23,44,3.4,7.3,Yes,Completed,REG-2025-OPQ-567,,False,False,False
+D165,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Action camera,82,16.0,5.5,OP004,2025-05-25,98,1.1,2.1,No,Completed,REG-2025-UVW-123,,False,False,False
+D167,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Defoliant,28,35.0,11.2,OP003,2025-05-27,40,3.5,7.6,Yes,Completed,REG-2025-ABC-789,,False,False,False
+D169,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom lens,86,20.0,6.2,OP004,2025-05-29,93,1.4,2.3,No,Completed,REG-2025-GHI-234,,False,False,False
+D183,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,83,20.0,5.3,OP004,2025-05-02,92,1.2,2.1,No,Completed,REG-2025-GHI-234,,False,False,False
+D184,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Herbicide,33,32.0,10.8,OP003,2025-05-03,46,3.2,7.5,No,Completed,REG-2025-JKL-567,,False,False,False
+D186,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Telephoto lens,86,21.0,6.3,OP004,2025-05-05,94,1.3,2.2,No,Completed,REG-2025-OPQ-123,,False,False,False
+D188,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Fungicide,29,33.0,9.2,OP003,2025-05-07,44,3.4,7.7,Yes,Completed,REG-2025-UVW-789,,False,False,False
+D190,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,ND filters,82,18.0,6.1,OP004,2025-05-09,97,1.1,2.3,No,Completed,REG-2025-ABC-345,,False,False,False
+D193,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Time-lapse camera,88,21.0,6.8,OP004,2025-05-12,93,1.3,2.6,No,Completed,REG-2025-JKL-234,,False,False,False
+D194,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.9,Liquid Tank,Nutrient solution,30,34.0,10.5,OP003,2025-05-13,42,3.3,7.1,Yes,Completed,REG-2025-MNO-567,,False,False,False
+D196,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Action camera,81,19.0,5.2,OP004,2025-05-15,96,1.1,2.1,No,Completed,REG-2025-RST-123,,False,False,False
+D198,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Defoliant,26,37.0,11.8,OP003,2025-05-17,40,3.6,8.0,Yes,Completed,REG-2025-XYZ-789,,False,False,False
+D200,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Zoom lens,89,23.0,6.5,OP004,2025-05-19,91,1.5,2.7,No,Completed,REG-2025-DEF-345,,False,False,False
+D214,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard lens,82,19.0,5.4,OP004,2025-05-02,91,1.3,2.2,No,Completed,REG-2025-RST-456,,False,False,False
+D215,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.6,Liquid Tank,Herbicide,31,30.0,10.2,OP003,2025-05-03,44,3.3,7.4,No,Completed,REG-2025-UVW-789,,False,False,False
+D217,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Telephoto lens,85,22.0,6.5,OP004,2025-05-05,95,1.2,2.3,No,Completed,REG-2025-ABC-345,,False,False,False
+D219,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Fungicide,28,31.0,9.5,OP003,2025-05-07,43,3.5,7.8,Yes,Completed,REG-2025-GHI-901,,False,False,False
+D221,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,ND filters,83,17.0,5.8,OP004,2025-05-09,99,1.0,2.1,No,Completed,REG-2025-MNO-567,,False,False,False
+D224,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.9,Camera,Time-lapse camera,87,24.0,6.2,OP004,2025-05-12,90,1.2,2.5,No,Completed,REG-2025-UVW-456,,False,False,False
+D225,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.7,Liquid Tank,Nutrient solution,30,32.0,10.5,OP003,2025-05-13,45,3.2,7.3,Yes,Completed,REG-2025-XYZ-789,,False,False,False
+D227,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Action camera,84,16.0,5.8,OP004,2025-05-15,97,1.0,2.2,No,Completed,REG-2025-DEF-345,,False,False,False
+D229,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Defoliant,29,34.0,11.8,OP003,2025-05-17,42,3.4,7.7,Yes,Completed,REG-2025-JKL-901,,False,False,False
+D231,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Zoom lens,88,20.0,6.1,OP004,2025-05-19,90,1.5,2.6,No,Completed,REG-2025-OPQ-567,,False,False,False
+D234,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,86,22.0,7.0,OP004,2025-05-27,95,1.2,2.2,No,Completed,REG-2025-XYZ-678,,False,False,False
+D235,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Insecticide,30,34.0,11.0,OP003,2025-05-28,40,3.4,7.9,Yes,Completed,REG-2025-ABC-901,,False,False,False
+D237,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Gimbal stabilizer,89,20.0,6.0,OP004,2025-05-30,97,1.1,2.4,No,Completed,REG-2025-GHI-567,,False,False,False
+D239,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.5,Liquid Tank,Growth regulator,25,32.0,10.0,OP003,2025-06-01,38,3.6,8.1,Yes,Completed,REG-2025-MNO-123,,False,False,False
+D241,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,UV filter,83,18.0,5.0,OP004,2025-06-03,99,1.0,1.9,No,Completed,REG-2025-RST-789,,False,False,False
+D244,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Wide lens,88,18.0,5.1,OP007,2025-06-06,96,1.2,2.4,No,Completed,REG-2025-JKL-678,,False,False,False
+D245,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Pesticide,31,35.0,11.2,OP003,2025-06-07,41,3.5,7.9,Yes,Completed,REG-2025-MNO-901,,False,False,False
+D248,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.9,OP004,2025-06-10,94,1.3,2.5,No,Completed,REG-2025-VWX-890,,False,False,False
+D249,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.2,Liquid Tank,Herbicide,29,33.0,9.8,OP003,2025-06-11,43,3.3,7.6,Yes,Completed,REG-2025-YZA-123,,False,False,False
+D252,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,ND filter,82,17.0,5.5,OP007,2025-06-14,97,1.1,2.2,No,Completed,REG-2025-HIJ-012,,False,False,False
+D253,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.9,Liquid Tank,Fungicide,32,34.0,10.5,OP003,2025-06-15,40,3.4,7.8,Yes,Completed,REG-2025-KLM-345,,False,False,False
+D256,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,87,19.0,5.7,OP004,2025-06-18,95,1.2,2.3,No,Completed,REG-2025-TUV-234,,False,False,False
+D257,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Insecticide,28,32.0,9.5,OP003,2025-06-19,42,3.2,7.7,Yes,Completed,REG-2025-WXY-567,,False,False,False
+D260,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Telephoto,83,21.0,6.2,OP007,2025-06-22,96,1.3,2.4,No,Completed,REG-2025-FGH-456,,False,False,False
+D261,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Herbicide,33,31.0,10.2,OP003,2025-06-23,45,3.1,7.4,Yes,Completed,REG-2025-IJK-789,,False,False,False
+D264,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard,86,20.0,5.8,OP004,2025-06-26,94,1.1,2.1,No,Completed,REG-2025-RST-678,,False,False,False
+D265,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Fungicide,27,35.0,9.9,OP003,2025-06-27,44,3.5,7.8,Yes,Completed,REG-2025-UVW-901,,False,False,False
+D268,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Zoom lens,84,19.0,5.2,OP007,2025-06-30,95,1.2,2.3,No,Completed,REG-2025-DEF-890,,False,False,False
+D269,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.5,Liquid Tank,Insecticide,30,32.0,10.8,OP003,2025-07-01,42,3.3,7.5,Yes,Completed,REG-2025-GHI-123,,False,False,False
+D272,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Wide angle,89,20.0,5.8,OP004,2025-07-04,93,1.1,2.1,No,Completed,REG-2025-OPQ-012,,False,False,False
+D273,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Herbicide,34,34.0,10.1,OP003,2025-07-05,47,3.1,7.2,Yes,Completed,REG-2025-RST-345,,False,False,False
+D276,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Telephoto,81,17.0,5.3,OP007,2025-07-08,98,1.3,2.4,No,Completed,REG-2025-ABC-234,,False,False,False
+D277,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Fungicide,26,32.0,9.2,OP003,2025-07-09,41,3.4,7.7,Yes,Completed,REG-2025-DEF-567,,False,False,False
+D280,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,87,20.0,5.7,OP004,2025-07-12,95,1.1,2.2,No,Completed,REG-2025-MNO-456,,False,False,False
+D281,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.6,Liquid Tank,Insecticide,33,33.0,10.5,OP003,2025-07-13,46,3.3,7.3,Yes,Completed,REG-2025-OPQ-789,,False,False,False
+D284,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide lens,82,18.0,5.9,OP007,2025-07-16,97,1.2,2.5,No,Completed,REG-2025-XYZ-678,,False,False,False
+D285,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Herbicide,28,35.0,9.8,OP003,2025-07-17,43,3.5,7.6,Yes,Completed,REG-2025-ABC-901,,False,False,False
+D288,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.5,OP004,2025-07-20,96,1.3,2.3,No,Completed,REG-2025-JKL-890,,False,False,False
+D289,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Fungicide,31,33.0,9.5,OP003,2025-07-21,40,3.3,7.9,Yes,Completed,REG-2025-MNO-123,,False,False,False
+D292,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,ND filter,88,17.0,5.2,OP007,2025-07-24,99,1.1,2.1,No,Completed,REG-2025-UVW-012,,False,False,False
+D293,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Insecticide,34,34.0,10.2,OP003,2025-07-25,45,3.4,7.7,Yes,Completed,REG-2025-XYZ-345,,False,False,False
+D296,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,83,19.0,5.6,OP004,2025-07-28,93,1.2,2.4,No,Completed,REG-2025-GHI-234,,False,False,False
+D297,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Herbicide,29,32.0,9.9,OP003,2025-07-29,44,3.2,7.5,Yes,Completed,REG-2025-JKL-567,,False,False,False
+D300,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,89,21.0,6.5,OP007,2025-08-01,97,1.3,2.5,No,Completed,REG-2025-RST-456,,False,False,False
+D301,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.2,Liquid Tank,Fungicide,32,31.0,10.5,OP003,2025-08-02,41,3.1,7.4,Yes,Completed,REG-2025-UVW-789,,False,False,False
+D304,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard,83,20.0,5.9,OP004,2025-08-05,95,1.1,2.3,No,Completed,REG-2025-DEF-678,,False,False,False
+D305,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.9,Liquid Tank,Insecticide,27,35.0,9.8,OP003,2025-08-06,44,3.5,7.7,Yes,Completed,REG-2025-GHI-901,,False,False,False
+D308,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Zoom lens,81,19.0,5.2,OP007,2025-08-09,96,1.2,2.1,No,Completed,REG-2025-OPQ-890,,False,False,False
+D309,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.3,Liquid Tank,Herbicide,30,32.0,10.8,OP003,2025-08-10,42,3.3,7.6,Yes,Completed,REG-2025-RST-123,,False,False,False
+D312,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.9,Camera,Wide angle,86,20.0,5.5,OP004,2025-08-13,94,1.1,2.3,No,Completed,REG-2025-ABC-012,,False,False,False
+D313,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Fungicide,33,34.0,10.1,OP003,2025-08-14,47,3.1,7.1,Yes,Completed,REG-2025-DEF-345,,False,False,False
+D316,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,84,17.0,5.3,OP007,2025-08-17,97,1.3,2.2,No,Completed,REG-2025-MNO-234,,False,False,False
+D317,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Insecticide,29,32.0,9.2,OP003,2025-08-18,40,3.4,7.8,Yes,Completed,REG-2025-OPQ-567,,False,False,False
+D320,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard lens,85,20.0,5.7,OP004,2025-08-21,94,1.1,2.1,No,Completed,REG-2025-XYZ-456,,False,False,False
+D321,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Herbicide,32,33.0,10.5,OP003,2025-08-22,45,3.3,7.3,Yes,Completed,REG-2025-ABC-789,,False,False,False
+D324,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Wide lens,89,18.0,5.9,OP007,2025-08-25,97,1.2,2.4,No,Completed,REG-2025-JKL-567,,False,False,False
+D325,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Fungicide,31,35.0,9.8,OP003,2025-08-26,40,3.5,7.9,Yes,Completed,REG-2025-MNO-890,,False,False,False
+D328,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Zoom,84,20.0,5.7,OP004,2025-08-29,93,1.3,2.5,No,Completed,REG-2025-UVW-789,,False,False,False
+D329,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.9,Liquid Tank,Insecticide,28,33.0,9.5,OP003,2025-08-30,42,3.2,7.6,Yes,Completed,REG-2025-XYZ-012,,False,False,False
+D332,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,ND filter,81,17.0,5.5,OP007,2025-09-02,97,1.1,2.2,No,Completed,REG-2025-GHI-901,,False,False,False
+D333,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Herbicide,33,34.0,10.5,OP003,2025-09-03,40,3.4,7.8,Yes,Completed,REG-2025-JKL-234,,False,False,False
+D336,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,87,19.0,5.7,OP004,2025-09-06,95,1.2,2.3,No,Completed,REG-2025-RST-123,,False,False,False
+D337,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Fungicide,26,32.0,9.5,OP003,2025-09-07,42,3.2,7.7,Yes,Completed,REG-2025-UVW-456,,False,False,False
+D340,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Telephoto,83,21.0,6.2,OP007,2025-09-10,96,1.3,2.4,No,Completed,REG-2025-DEF-345,,False,False,False
+D341,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Insecticide,32,31.0,10.2,OP003,2025-09-11,45,3.1,7.4,Yes,Completed,REG-2025-GHI-678,,False,False,False
+D344,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard,86,20.0,5.8,OP004,2025-09-14,94,1.1,2.1,No,Completed,REG-2025-OPQ-567,,False,False,False
+D345,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Herbicide,27,35.0,9.9,OP003,2025-09-15,44,3.5,7.8,Yes,Completed,REG-2025-RST-890,,False,False,False
+D348,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Zoom lens,84,19.0,5.2,OP007,2025-09-18,95,1.2,2.3,No,Completed,REG-2025-ABC-789,,False,False,False
+D349,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.2,Liquid Tank,Fungicide,30,32.0,10.8,OP003,2025-09-19,42,3.3,7.5,Yes,Completed,REG-2025-DEF-901,,False,False,False
+D352,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Wide angle,89,20.0,5.8,OP004,2025-09-22,93,1.1,2.1,No,Completed,REG-2025-MNO-890,,False,False,False
+D353,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Insecticide,34,34.0,10.1,OP003,2025-09-23,47,3.1,7.2,Yes,Completed,REG-2025-OPQ-123,,False,False,False
+D356,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Telephoto,81,17.0,5.3,OP007,2025-09-26,98,1.3,2.4,No,Completed,REG-2025-XYZ-012,,False,False,False
+D357,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Herbicide,26,32.0,9.2,OP003,2025-09-27,41,3.4,7.7,Yes,Completed,REG-2025-ABC-345,,False,False,False
+D360,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,87,20.0,5.7,OP004,2025-09-30,95,1.1,2.2,No,Completed,REG-2025-JKL-234,,False,False,False
+D361,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.6,Liquid Tank,Fungicide,33,33.0,10.5,OP003,2025-10-01,46,3.3,7.3,Yes,Completed,REG-2025-MNO-567,,False,False,False
+D364,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide lens,82,18.0,5.9,OP007,2025-10-04,97,1.2,2.5,No,Completed,REG-2025-UVW-456,,False,False,False
+D365,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Insecticide,28,35.0,9.8,OP003,2025-10-05,43,3.5,7.6,Yes,Completed,REG-2025-XYZ-789,,False,False,False
+D368,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.5,OP004,2025-10-08,96,1.3,2.3,No,Completed,REG-2025-GHI-678,,False,False,False
+D369,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Herbicide,31,33.0,9.5,OP003,2025-10-09,40,3.3,7.9,Yes,Completed,REG-2025-JKL-901,,False,False,False
+D372,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,ND filter,88,17.0,5.2,OP007,2025-10-12,99,1.1,2.1,No,Completed,REG-2025-RST-890,,False,False,False
+D373,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Fungicide,34,34.0,10.2,OP003,2025-10-13,45,3.4,7.7,Yes,Completed,REG-2025-UVW-123,,False,False,False
+D376,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,83,19.0,5.6,OP004,2025-10-16,93,1.2,2.4,No,Completed,REG-2025-DEF-901,,False,False,False
+D377,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Insecticide,29,32.0,9.9,OP003,2025-10-17,44,3.2,7.5,Yes,Completed,REG-2025-GHI-234,,False,False,False
+D380,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,89,21.0,6.5,OP007,2025-10-20,97,1.3,2.5,No,Completed,REG-2025-OPQ-123,,False,False,False
+D381,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.2,Liquid Tank,Herbicide,32,31.0,10.5,OP003,2025-10-21,41,3.1,7.4,Yes,Completed,REG-2025-RST-456,,False,False,False
+D384,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard,83,20.0,5.9,OP004,2025-10-24,95,1.1,2.3,No,Completed,REG-2025-ABC-345,,False,False,False
+D385,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.9,Liquid Tank,Fungicide,27,35.0,9.8,OP003,2025-10-25,44,3.5,7.7,Yes,Completed,REG-2025-DEF-678,,False,False,False
+D388,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Zoom lens,81,19.0,5.2,OP007,2025-10-28,96,1.2,2.1,No,Completed,REG-2025-MNO-567,,False,False,False
+D389,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.3,Liquid Tank,Insecticide,30,32.0,10.8,OP003,2025-10-29,42,3.3,7.6,Yes,Completed,REG-2025-OPQ-890,,False,False,False
+D392,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.9,Camera,Wide angle,86,20.0,5.5,OP004,2025-11-01,94,1.1,2.3,No,Completed,REG-2025-XYZ-789,,False,False,False
+D393,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Herbicide,33,34.0,10.1,OP003,2025-11-02,47,3.1,7.1,Yes,Completed,REG-2025-ABC-012,,False,False,False
+D396,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,84,17.0,5.3,OP007,2025-11-05,97,1.3,2.2,No,Completed,REG-2025-JKL-901,,False,False,False
+D397,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Fungicide,29,32.0,9.2,OP003,2025-11-06,40,3.4,7.8,Yes,Completed,REG-2025-MNO-234,,False,False,False
+D400,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard lens,85,20.0,5.7,OP004,2025-11-09,94,1.1,2.1,No,Completed,REG-2025-UVW-123,,False,False,False
+D401,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Insecticide,32,33.0,10.5,OP003,2025-11-10,45,3.3,7.3,Yes,Completed,REG-2025-XYZ-456,,False,False,False
+D404,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Wide lens,89,18.0,5.9,OP007,2025-11-13,97,1.2,2.4,No,Completed,REG-2025-GHI-234,,False,False,False
+D405,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Herbicide,30,32.0,10.8,OP003,2025-11-14,42,3.3,7.5,Yes,Completed,REG-2025-JKL-567,,False,False,False
+D408,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Wide angle,86,20.0,5.8,OP004,2025-11-17,93,1.1,2.1,No,Completed,REG-2025-RST-456,,False,False,False
+D409,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Fungicide,34,34.0,10.1,OP003,2025-11-18,47,3.1,7.2,Yes,Completed,REG-2025-UVW-789,,False,False,False
+D412,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,84,17.0,5.3,OP007,2025-11-21,97,1.3,2.2,No,Completed,REG-2025-DEF-678,,False,False,False
+D413,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Insecticide,29,32.0,9.2,OP003,2025-11-22,40,3.4,7.8,Yes,Completed,REG-2025-GHI-901,,False,False,False
+D416,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard lens,85,20.0,5.7,OP004,2025-11-25,94,1.1,2.1,No,Completed,REG-2025-OPQ-890,,False,False,False
+D417,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Herbicide,32,33.0,10.5,OP003,2025-11-26,45,3.3,7.3,Yes,Completed,REG-2025-RST-123,,False,False,False
+D420,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Wide lens,89,18.0,5.9,OP007,2025-11-29,97,1.2,2.4,No,Completed,REG-2025-ABC-012,,False,False,False
+D421,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Fungicide,31,35.0,9.8,OP003,2025-11-30,40,3.5,7.9,Yes,Completed,REG-2025-DEF-345,,False,False,False
+D424,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.9,OP004,2025-12-03,94,1.3,2.5,No,Completed,REG-2025-MNO-234,,False,False,False
+D425,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.2,Liquid Tank,Insecticide,29,33.0,9.8,OP003,2025-12-04,43,3.3,7.6,Yes,Completed,REG-2025-OPQ-567,,False,False,False
+D428,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,ND filter,82,17.0,5.5,OP007,2025-12-07,97,1.1,2.2,No,Completed,REG-2025-XYZ-456,,False,False,False
+D429,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.9,Liquid Tank,Herbicide,32,34.0,10.5,OP003,2025-12-08,40,3.4,7.8,Yes,Completed,REG-2025-ABC-789,,False,False,False
+D432,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,87,19.0,5.7,OP004,2025-12-11,95,1.2,2.3,No,Completed,REG-2025-JKL-567,,False,False,False
+D433,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Fungicide,28,32.0,9.5,OP003,2025-12-12,42,3.2,7.7,Yes,Completed,REG-2025-MNO-890,,False,False,False
+D436,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Telephoto,83,21.0,6.2,OP007,2025-12-15,96,1.3,2.4,No,Completed,REG-2025-UVW-789,,False,False,False
+D437,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Insecticide,33,31.0,10.2,OP003,2025-12-16,45,3.1,7.4,Yes,Completed,REG-2025-XYZ-012,,False,False,False
+D440,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard,86,20.0,5.8,OP004,2025-12-19,94,1.1,2.1,No,Completed,REG-2025-GHI-901,,False,False,False
+D441,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Herbicide,27,35.0,9.9,OP003,2025-12-20,44,3.5,7.8,Yes,Completed,REG-2025-JKL-234,,False,False,False
+D444,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Zoom lens,84,19.0,5.2,OP007,2025-12-23,95,1.2,2.3,No,Completed,REG-2025-RST-123,,False,False,False
+D445,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.5,Liquid Tank,Fungicide,30,32.0,10.8,OP003,2025-12-24,42,3.3,7.5,Yes,Completed,REG-2025-UVW-456,,False,False,False
+D448,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Wide angle,89,20.0,5.8,OP004,2025-12-27,93,1.1,2.1,No,Completed,REG-2025-DEF-345,,False,False,False
+D449,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Insecticide,34,34.0,10.1,OP003,2025-12-28,47,3.1,7.2,Yes,Completed,REG-2025-GHI-678,,False,False,False
+D452,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Telephoto,81,17.0,5.3,OP007,2025-12-31,98,1.3,2.4,No,Completed,REG-2025-OPQ-567,,False,False,False
+D453,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Herbicide,26,32.0,9.2,OP003,2026-01-01,41,3.4,7.7,Yes,Completed,REG-2025-RST-890,,False,False,False
+D456,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,87,20.0,5.7,OP004,2026-01-04,95,1.1,2.2,No,Completed,REG-2025-ABC-789,,False,False,False
+D457,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.6,Liquid Tank,Fungicide,33,33.0,10.5,OP003,2026-01-05,46,3.3,7.3,Yes,Completed,REG-2025-DEF-901,,False,False,False
+D460,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide lens,82,18.0,5.9,OP007,2026-01-08,97,1.2,2.5,No,Completed,REG-2025-MNO-890,,False,False,False
+D461,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Insecticide,28,35.0,9.8,OP003,2026-01-09,43,3.5,7.6,Yes,Completed,REG-2025-OPQ-123,,False,False,False
+D464,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.5,OP004,2026-01-12,96,1.3,2.3,No,Completed,REG-2025-XYZ-012,,False,False,False
+D465,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Herbicide,31,33.0,9.5,OP003,2026-01-13,40,3.3,7.9,Yes,Completed,REG-2025-ABC-345,,False,False,False
+D468,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Zoom lens,84,19.0,5.2,OP007,2026-01-16,95,1.2,2.3,No,Completed,REG-2025-JKL-234,,False,False,False
+D469,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.5,Liquid Tank,Fungicide,30,32.0,10.8,OP003,2026-01-17,42,3.3,7.5,Yes,Completed,REG-2025-MNO-567,,False,False,False
+D472,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.8,Camera,Wide angle,89,20.0,5.8,OP004,2026-01-20,93,1.1,2.1,No,Completed,REG-2025-UVW-456,,False,False,False
+D473,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.1,Liquid Tank,Insecticide,34,34.0,10.1,OP003,2026-01-21,47,3.1,7.2,Yes,Completed,REG-2025-XYZ-789,,False,False,False
+D476,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Telephoto,81,17.0,5.3,OP007,2026-01-24,98,1.3,2.4,No,Completed,REG-2025-GHI-678,,False,False,False
+D477,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Herbicide,26,32.0,9.2,OP003,2026-01-25,41,3.4,7.7,Yes,Completed,REG-2025-JKL-901,,False,False,False
+D480,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard lens,87,20.0,5.7,OP004,2026-01-28,95,1.1,2.2,No,Completed,REG-2025-RST-890,,False,False,False
+D481,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.6,Liquid Tank,Fungicide,33,33.0,10.5,OP003,2026-01-29,46,3.3,7.3,Yes,Completed,REG-2025-UVW-123,,False,False,False
+D484,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide lens,82,18.0,5.9,OP007,2026-02-01,97,1.2,2.5,No,Completed,REG-2025-DEF-901,,False,False,False
+D485,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.2,Liquid Tank,Insecticide,28,35.0,9.8,OP003,2026-02-02,43,3.5,7.6,Yes,Completed,REG-2025-GHI-234,,False,False,False
+D488,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Zoom,85,20.0,5.5,OP004,2026-02-05,96,1.3,2.3,No,Completed,REG-2025-OPQ-123,,False,False,False
+D489,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.1,Liquid Tank,Herbicide,31,33.0,9.5,OP003,2026-02-06,40,3.3,7.9,Yes,Completed,REG-2025-RST-456,,False,False,False
+D492,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,ND filter,88,17.0,5.2,OP007,2026-02-09,99,1.1,2.1,No,Completed,REG-2025-ABC-345,,False,False,False
+D493,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Fungicide,34,34.0,10.2,OP003,2026-02-10,45,3.4,7.7,Yes,Completed,REG-2025-DEF-678,,False,False,False
+D496,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Wide angle,83,19.0,5.6,OP004,2026-02-13,93,1.2,2.4,No,Completed,REG-2025-MNO-567,,False,False,False
+D497,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.5,Liquid Tank,Insecticide,29,32.0,9.9,OP003,2026-02-14,44,3.2,7.5,Yes,Completed,REG-2025-OPQ-890,,False,False,False
+D500,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,89,21.0,6.5,OP007,2026-02-17,97,1.3,2.5,No,Completed,REG-2025-XYZ-789,,False,False,False
+D501,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.2,Liquid Tank,Herbicide,32,31.0,10.5,OP003,2026-02-18,41,3.1,7.4,Yes,Completed,REG-2025-ABC-012,,False,False,False
+D504,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Standard,83,20.0,5.9,OP004,2026-02-21,95,1.1,2.3,No,Completed,REG-2025-JKL-901,,False,False,False
+D505,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.9,Liquid Tank,Fungicide,27,35.0,9.8,OP003,2026-02-22,44,3.5,7.7,Yes,Completed,REG-2025-MNO-234,,False,False,False
+D508,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.3,Camera,Zoom lens,81,19.0,5.2,OP007,2026-02-25,96,1.2,2.1,No,Completed,REG-2025-UVW-123,,False,False,False
+D509,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,19.3,Liquid Tank,Insecticide,30,32.0,10.8,OP003,2026-02-26,42,3.3,7.6,Yes,Completed,REG-2025-XYZ-456,,False,False,False
+D512,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.9,Camera,Wide angle,86,20.0,5.5,OP004,2026-03-01,94,1.1,2.3,No,Completed,REG-2025-GHI-234,,False,False,False
+D513,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Herbicide,33,34.0,10.1,OP003,2026-03-02,47,3.1,7.1,Yes,Completed,REG-2025-JKL-567,,False,False,False
+D516,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.2,Camera,Telephoto,8444,17.0,5.3,OP007,2026-03-05,97,1.3,2.2,No,Completed,REG-2025-RST-456,,False,False,True
+D517,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Fungicide,29,32.0,9.2,OP003,2026-03-06,40,3.4,7.8,Yes,Completed,REG-2025-UVW-789,,False,False,False
+D520,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.6,Camera,Standard lens,85,20.0,5.7,OP004,2026-03-09,94,1.1,2.1,No,Completed,REG-2025-DEF-678,,False,False,False
+D521,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.8,Liquid Tank,Insecticide,32,33.0,10.5,OP003,2026-03-10,45,3.3,7.3,Yes,Completed,REG-2025-GHI-901,,False,False,False
+D742,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.4,Camera,Standard lens,87,19.0,5.3,OP004,2026-09-21,95,1.2,2.2,No,Completed,REG-2026-DEF-567,,False,False,False
+D743,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.1,Liquid Tank,Herbicide,33,33.0,10.7,OP003,2026-09-22,42,3.4,7.6,Yes,Completed,REG-2026-GHI-890,,False,False,False
+D746,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.7,Camera,Zoom lens,84,20.0,5.8,OP004,2026-09-25,94,1.1,2.3,No,Completed,REG-2026-OPQ-789,,False,False,False
+D747,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,18.8,Liquid Tank,Fungicide,29,32.0,9.5,OP003,2026-09-26,44,3.2,7.7,Yes,Completed,REG-2026-RST-012,,False,False,False
+D750,Aerial Photography,Small,SnapShot Mini,PhotoFly,4,1.0,0.5,Camera,Wide-angle lens,83,21.0,6.2,OP004,2026-09-29,96,1.3,2.4,No,Completed,REG-2026-ABC-901,,False,False,False
+D751,Agricultural Spraying,Large,CropMaster,AgriDrones,8,20.0,17.5,Liquid Tank,Insecticide,33,31.0,10.2,OP003,2026-09-30,45,3.1,7.4,Yes,Completed,REG-2026-DEF-234,,False,False,False

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <p class="tag">Topic {{ topic_id }}: GPS drift anomalies</p>
+    <h1>{{ title }}</h1>
+    <p class="lead">How much does the GPS accuracy a drone reports change with the job it is doing and the wind it flies in? This application cleans a drone operations log, compares two applications, and shows the results in a protected dashboard.</p>
+    <p><a class="btn" href="{{ url_for('register') }}">Create an account</a> <a class="btn ghost" href="{{ url_for('login') }}">Sign in</a></p>
+  </div>
+  {% include "_fixfield.html" %}
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Signed out{% endblock %}
+{% block body_class %}auth{% endblock %}
+{% block content %}
+<section class="out">
+  {% with field_class="collapse" %}{% include "_fixfield.html" %}{% endwith %}
+  <h1>You are signed out</h1>
+  <p class="sub">The session has ended. Protected pages need a new sign in.</p>
+  <a class="btn" href="{{ url_for('login') }}">Sign in again</a>
+</section>
+{% endblock %}

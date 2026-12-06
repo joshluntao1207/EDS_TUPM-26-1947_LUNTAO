@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Methodology{% endblock %}
+{% block content %}
+<article class="prose">
+  <h1>Methodology</h1>
+  <h2>Data source</h2>
+  <p>Supplemental Drone Telemetry Data, Drone Operations Log (Kaggle). Add the exact URL and license here. The dataset appears synthetic or semi-synthetic and is disclosed as such. One row is one flight.</p>
+  <h2>Processing steps</h2>
+  <p>Load, standardize numeric and date fields, apply the approved filter, clean (listwise deletion of missing values, duplicate removal, invalid-value removal; outliers are flagged by the 1.5 IQR rule, not removed), then compute statistics with NumPy using sample formulas (ddof = 1).</p>
+  <h2>Limitations</h2>
+  <p>GPS accuracy is a value the drone reported, in meters. It is not an error measured against a surveyed position. Associations do not show causation.</p>
+  <h2>Relation to the paper</h2>
+  <p>The paper reports the same filter, cleaning rules, and statistics shown on the dashboard.</p>
+</article>
+{% endblock %}

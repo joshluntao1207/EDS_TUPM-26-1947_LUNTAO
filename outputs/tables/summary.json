@@ -1,0 +1,242 @@
+{
+  "topic_id": "AUT-03",
+  "title": "Reported GPS Accuracy in Drone Operations",
+  "source": "drone_operations_log.csv",
+  "filter": {
+    "applications": [
+      "Aerial Photography",
+      "Agricultural Spraying"
+    ],
+    "date_start": null,
+    "date_end": null
+  },
+  "generated_at": "2026-12-06T23:55:35",
+  "load": {
+    "raw_rows": 552,
+    "malformed_lines_skipped": 2
+  },
+  "standardize": {
+    "conversion_failures": {
+      "GPS Accuracy (meters)": 0,
+      "Wind Speed (m/s)": 0,
+      "Altitude (meters)": 0,
+      "Flight Date": 0
+    }
+  },
+  "filter_log": {
+    "rows_after_filter": 224
+  },
+  "clean": {
+    "rows_in": 224,
+    "missing_dropped": 0,
+    "duplicates_removed": 8,
+    "invalid_removed": 0,
+    "final_rows": 216,
+    "outliers_flagged_iqr": {
+      "GPS Accuracy (meters)": 0,
+      "Wind Speed (m/s)": 0,
+      "Altitude (meters)": 1
+    }
+  },
+  "ddof": 1,
+  "figures": {
+    "static": [
+      {
+        "file": "hist_gps_accuracy.png",
+        "title": "Histogram of reported GPS accuracy",
+        "question": "How is reported GPS accuracy distributed, and do the applications overlap?",
+        "finding": "Across 216 flights the median is 1.40 m and the mean 2.20 m. Ranges: Aerial Photography 0.5 to 1.5 m; Agricultural Spraying 3.0 to 4.0 m."
+      },
+      {
+        "file": "box_by_application.png",
+        "title": "Boxplot by application",
+        "question": "How do the two approved groups differ in level and spread?",
+        "finding": "Medians: Aerial Photography 1.20 m; Agricultural Spraying 3.30 m. IQR: Aerial Photography 0.20 m; Agricultural Spraying 0.20 m."
+      },
+      {
+        "file": "scatter_wind_accuracy.png",
+        "title": "Wind speed vs reported GPS accuracy",
+        "question": "Is wind speed associated with reported GPS accuracy, overall and within each group?",
+        "finding": "Pooled Pearson r = 0.996; within groups: Aerial Photography r = 0.797; Agricultural Spraying r = 0.758. This is association only, and pooling two groups can inflate r."
+      }
+    ],
+    "animations": [
+      {
+        "file": "cumulative_scatter.html",
+        "title": "Animation 1: cumulative flights by month",
+        "meaning": "Frame variable: calendar month of Flight Date (chronological). Each frame shows all flights up to that month, from 2025-03 to 2026-09. Axes are fixed across frames.",
+        "finding": "Watch whether the two applications stay in separate clouds as flights accumulate."
+      },
+      {
+        "file": "monthly_boxes.html",
+        "title": "Animation 2: monthly distributions by application",
+        "meaning": "Frame variable: calendar month of Flight Date. Each frame shows only the flights of that month (4 to 40 flights per frame). An empty box means that application had no flights that month. The y-axis is fixed.",
+        "finding": "Compare whether each application's level and spread stay similar from month to month."
+      }
+    ]
+  },
+  "preview": [
+    {
+      "Drone ID": "D003",
+      "Application": "Agricultural Spraying",
+      "Flight Date": "2025-03-22",
+      "GPS Accuracy (meters)": "3.5",
+      "Wind Speed (m/s)": "7.8",
+      "Altitude (meters)": "30"
+    },
+    {
+      "Drone ID": "D004",
+      "Application": "Aerial Photography",
+      "Flight Date": "2025-03-23",
+      "GPS Accuracy (meters)": "1.2",
+      "Wind Speed (m/s)": "2.1",
+      "Altitude (meters)": "80"
+    },
+    {
+      "Drone ID": "D028",
+      "Application": "Agricultural Spraying",
+      "Flight Date": "2025-03-02",
+      "GPS Accuracy (meters)": "4.0",
+      "Wind Speed (m/s)": "8.1",
+      "Altitude (meters)": "25"
+    },
+    {
+      "Drone ID": "D029",
+      "Application": "Aerial Photography",
+      "Flight Date": "2025-03-01",
+      "GPS Accuracy (meters)": "0.5",
+      "Wind Speed (m/s)": "1.0",
+      "Altitude (meters)": "10"
+    },
+    {
+      "Drone ID": "D043",
+      "Application": "Agricultural Spraying",
+      "Flight Date": "2025-04-03",
+      "GPS Accuracy (meters)": "3.0",
+      "Wind Speed (m/s)": "7.0",
+      "Altitude (meters)": "35"
+    },
+    {
+      "Drone ID": "D044",
+      "Application": "Aerial Photography",
+      "Flight Date": "2025-04-04",
+      "GPS Accuracy (meters)": "1.0",
+      "Wind Speed (m/s)": "1.9",
+      "Altitude (meters)": "90"
+    },
+    {
+      "Drone ID": "D052",
+      "Application": "Aerial Photography",
+      "Flight Date": "2025-04-12",
+      "GPS Accuracy (meters)": "1.1",
+      "Wind Speed (m/s)": "2.1",
+      "Altitude (meters)": "84"
+    },
+    {
+      "Drone ID": "D053",
+      "Application": "Agricultural Spraying",
+      "Flight Date": "2025-04-13",
+      "GPS Accuracy (meters)": "3.2",
+      "Wind Speed (m/s)": "7.1",
+      "Altitude (meters)": "33"
+    },
+    {
+      "Drone ID": "D055",
+      "Application": "Aerial Photography",
+      "Flight Date": "2025-04-15",
+      "GPS Accuracy (meters)": "1.4",
+      "Wind Speed (m/s)": "2.4",
+      "Altitude (meters)": "89"
+    },
+    {
+      "Drone ID": "D057",
+      "Application": "Agricultural Spraying",
+      "Flight Date": "2025-04-17",
+      "GPS Accuracy (meters)": "3.4",
+      "Wind Speed (m/s)": "7.6",
+      "Altitude (meters)": "29"
+    }
+  ],
+  "stats": {
+    "GPS Accuracy (meters)": {
+      "count": 216,
+      "mean": 2.1953703703703704,
+      "median": 1.4,
+      "std": 1.0777568659896206,
+      "variance": 1.161559862187769,
+      "skewness": 0.12088181736386122,
+      "range": 3.5,
+      "iqr": 2.0999999999999996
+    },
+    "Wind Speed (m/s)": {
+      "count": 216,
+      "mean": 4.759722222222222,
+      "median": 2.5,
+      "std": 2.662084847715059,
+      "variance": 7.086695736434109,
+      "skewness": 0.11529858431744797,
+      "range": 7.1,
+      "iqr": 5.324999999999999
+    },
+    "Altitude (meters)": {
+      "count": 216,
+      "mean": 97.50462962962963,
+      "median": 81.0,
+      "std": 571.2142350327487,
+      "variance": 326285.7023040482,
+      "skewness": 14.645122397724112,
+      "range": 8434.0,
+      "iqr": 55.0
+    }
+  },
+  "groups": {
+    "Aerial Photography": {
+      "count": 114,
+      "mean": 1.1877192982456142,
+      "median": 1.2,
+      "std": 0.13112201362143713,
+      "variance": 0.017192982456140343,
+      "skewness": -0.847912420905187,
+      "range": 1.0,
+      "iqr": 0.19999999999999996
+    },
+    "Agricultural Spraying": {
+      "count": 102,
+      "mean": 3.32156862745098,
+      "median": 3.3,
+      "std": 0.1626680097076738,
+      "variance": 0.02646088138225586,
+      "skewness": 0.5444376106750934,
+      "range": 1.0,
+      "iqr": 0.19999999999999973
+    }
+  },
+  "correlation": {
+    "x": "Wind Speed (m/s)",
+    "y": "GPS Accuracy (meters)",
+    "method": "Pearson",
+    "n": 216,
+    "r": 0.9961213959783177
+  },
+  "group_correlation": {
+    "Aerial Photography": {
+      "n": 114,
+      "r": 0.7973480068477171
+    },
+    "Agricultural Spraying": {
+      "n": 102,
+      "r": 0.7580381011871947
+    }
+  },
+  "altitude_without_outliers": {
+    "count": 215,
+    "mean": 58.68372093023256,
+    "median": 81.0,
+    "std": 27.63433569772334,
+    "variance": 763.6565094544665,
+    "skewness": -0.0914466205554926,
+    "range": 80.0,
+    "iqr": 55.0
+  },
+  "runtime_s": 3.299
+}

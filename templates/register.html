@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Sign up{% endblock %}
+{% block body_class %}auth{% endblock %}
+{% block content %}
+<section class="auth-grid">
+  <div class="sheet">{% include "_fixfield.html" %}<p class="caption">Create an account to see how reported accuracy changes with wind and application.</p></div>
+  <form class="card" method="post" novalidate>
+    {{ form.hidden_tag() }}
+    <h1>Create account</h1>
+    <p class="sub">Use any email. Passwords are stored hashed.</p>
+    {% with f=form.email, autocomplete="email" %}{% include "_form_field.html" %}{% endwith %}
+    {% with f=form.password, autocomplete="new-password" %}{% include "_form_field.html" %}{% endwith %}
+    {% with f=form.confirm, autocomplete="new-password" %}{% include "_form_field.html" %}{% endwith %}
+    {{ form.submit(class="btn") }}
+    <p class="alt">Already registered? <a href="{{ url_for('login') }}">Sign in</a></p>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,5 @@
+<div class="field {{ field_class|default('') }}" aria-hidden="true">
+  <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+  <span class="cross"></span>
+  {% for i in range(1, 25) %}<span class="fix" style="--a:{{ i * 47 }}deg;--r:{{ (i * 13) % 70 + 22 }}px;--t:{{ 3 + (i % 5) }}s"></span>{% endfor %}
+</div>

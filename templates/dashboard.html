@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<section class="dash">
+  <div class="dash-head">
+    <div>
+      <h1>{{ title }}</h1>
+      <p class="sub">Topic {{ topic_id }}{% if s %} · source {{ s.source }} · {{ s.clean.final_rows }} flights analyzed{% endif %}</p>
+    </div>
+    <form method="post" action="{{ url_for('run_analysis') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="btn" type="submit">Run analysis</button>
+    </form>
+  </div>
+
+  {% if not s %}
+    <div class="card empty"><h2>No results yet</h2>
+    <p>Put the dataset at <code>data/drone_operations_log.csv</code>, then select Run analysis.</p></div>
+  {% else %}
+  <h2>Data and cleaning</h2>
+  <div class="grid">
+    <div class="card"><h3>Row counts</h3>
+      <p>Raw rows: {{ s.load.raw_rows }}<br>Malformed lines skipped: {{ s.load.malformed_lines_skipped }}<br>
+      After filter ({{ s.filter.applications|join(' / ') }}): {{ s.filter_log.rows_after_filter }}<br>
+      Missing dropped: {{ s.clean.missing_dropped }}<br>Duplicates removed: {{ s.clean.duplicates_removed }}<br>
+      Invalid removed: {{ s.clean.invalid_removed }}<br><strong>Final rows: {{ s.clean.final_rows }}</strong></p></div>
+    <div class="card"><h3>Outliers flagged (1.5 IQR, kept)</h3>
+      <p>{% for k, v in s.clean.outliers_flagged_iqr.items() %}{{ k }}: {{ v }}<br>{% endfor %}</p>
+      <p class="note">Run time {{ s.runtime_s }} s · generated {{ s.generated_at }}</p></div>
+  </div>
+  <div class="scroll"><table><thead><tr>{% for k in s.preview[0] %}<th>{{ k }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in s.preview %}<tr>{% for v in r.values() %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+
+  <h2>Statistics (sample, ddof = {{ s.ddof }})</h2>
+  <div class="scroll"><table><thead><tr><th>Variable</th><th>n</th><th>Mean</th><th>Median</th><th>Std</th><th>Variance</th><th>Skewness</th><th>IQR</th></tr></thead><tbody>
+  {% for k, d in s.stats.items() %}<tr><td>{{ k }}</td><td>{{ d.count }}</td><td>{{ '%.3f'|format(d.mean) }}</td><td>{{ '%.3f'|format(d.median) }}</td><td>{{ '%.3f'|format(d.std) }}</td><td>{{ '%.3f'|format(d.variance) }}</td><td>{{ '%.3f'|format(d.skewness) if d.skewness is not none else 'undefined' }}</td><td>{{ '%.3f'|format(d.iqr) }}</td></tr>{% endfor %}
+  </tbody></table></div>
+  <p>Pearson r between wind speed and reported GPS accuracy: <strong>{{ '%.3f'|format(s.correlation.r) }}</strong> (n = {{ s.correlation.n }}). This shows association only.</p>
+
+  <p>Pearson r within each group (association only): {% for g, d in s.group_correlation.items() %}{{ g }} {{ '%.3f'|format(d.r) if d.r is not none else 'undefined' }} (n = {{ d.n }}){% if not loop.last %}; {% endif %}{% endfor %}.</p>
+  {% if s.altitude_without_outliers %}<p>Altitude without the flagged outlier(s): mean {{ '%.1f'|format(s.altitude_without_outliers.mean) }} m, median {{ '%.1f'|format(s.altitude_without_outliers.median) }} m, std {{ '%.1f'|format(s.altitude_without_outliers.std) }} m (n = {{ s.altitude_without_outliers.count }}).</p>{% endif %}
+
+  <h2>Group comparison: reported GPS accuracy (m)</h2>
+  <div class="grid">{% for g, d in s.groups.items() %}<div class="card"><h3>{{ g }}</h3>
+    {% if d.note %}<p>{{ d.note }} (n = {{ d.count }})</p>{% else %}<p>n = {{ d.count }}<br>Mean {{ '%.3f'|format(d.mean) }} · median {{ '%.3f'|format(d.median) }}<br>Std {{ '%.3f'|format(d.std) }}</p>{% endif %}</div>{% endfor %}</div>
+
+  <h2>Static graphs</h2>
+  {% for f in s.figures.static %}<div class="card fig"><img src="{{ url_for('output_file', filename='static/' + f.file) }}" alt="{{ f.title }}">
+    <div><h3>{{ f.title }}</h3><p><strong>Question:</strong> {{ f.question }}</p><p>{{ f.finding }}</p></div></div>{% endfor %}
+  <h2>Animations</h2>
+  {% for a in s.figures.animations %}<div class="card"><h3>{{ a.title }}</h3>
+    <iframe class="anim" scrolling="no" src="{{ url_for('output_file', filename='animations/' + a.file) }}" title="{{ a.title }}"></iframe>
+    <p>{{ a.meaning }}</p><p>{{ a.finding }}</p></div>{% endfor %}
+  {% endif %}
+</section>
+{% endblock %}
